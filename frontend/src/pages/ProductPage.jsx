@@ -3,6 +3,7 @@ import products from '../data/products.json'
 import { useCartStore } from '../store/cartStore'
 import FragranceComparison from '../components/FragranceComparison'
 import NotesPyramid from '../components/NotesPyramid'
+import CopyProductLink from '../components/CopyProductLink'
 import { discount, SALE_LABEL } from '../lib/price'
 import styles from './ProductPage.module.css'
 
@@ -27,13 +28,16 @@ export default function ProductPage() {
   return (
     <div className="page">
       <header className={styles.header}>
-        <button className={styles.back} onClick={() => navigate(-1)}>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <button className={styles.back} aria-label="Назад в каталог" onClick={() => {
+          if (window.history.state?.idx > 0) navigate(-1)
+          else navigate('/', { replace: true })
+        }}>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none">
             <path d="M19 12H5M12 5l-7 7 7 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
         </button>
         <span className={styles.headerTitle}>{product.name}</span>
-        <div style={{ width: 28 }} />
+        <CopyProductLink key={product.id} productId={product.id} />
       </header>
 
       <div className={styles.imgWrap}>
