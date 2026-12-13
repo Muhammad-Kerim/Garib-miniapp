@@ -4609,6 +4609,18 @@
     "description": "Мужской аромат линии Solano Homme Sport — энергичный и лёгкий в носке."
   },
   {
+    "id": 231,
+    "catalogNumber": "94",
+    "name": "Celsius",
+    "subBrand": "Solano",
+    "category": "мужские",
+    "price": 2500,
+    "oldPrice": 3500,
+    "volume": 50,
+    "image": "/images/231-celsius.webp",
+    "description": "Мужской аромат линии Solano в чёрно-красном флаконе — тёплый и уверенный."
+  },
+  {
     "id": 219,
     "catalogNumber": "95",
     "name": "Joie Golden Pear",
@@ -4649,6 +4661,20 @@
     "volume": 50,
     "image": "/images/220-heronies.webp",
     "description": "Женский аромат линии The Conqueror — элегантный и уверенный."
+  },
+  {
+    "id": 232,
+    "catalogNumber": "97",
+    "name": "Not a Perfume Minimalist",
+    "subBrand": "Solano",
+    "category": "женские",
+    "price": 2500,
+    "oldPrice": 3500,
+    "volume": 50,
+    "image": "/images/232-not-a-perfume-minimalist.webp",
+    "description": "Лёгкий чистый аромат по мотивам культового Juliette Has a Gun Not a Perfume.",
+    "originalBrand": "Juliette Has a Gun",
+    "originalName": "Not a Perfume"
   },
   {
     "id": 221,
